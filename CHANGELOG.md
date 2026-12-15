@@ -1,5 +1,37 @@
 # Novidades
 
+## 0.91.0
+
+Central de desempenho e personalização para PC gamer.
+
+**Baixar:** https://tiosilvaa.com/max · Windows 10 e 11
+
+### Novidades
+- **Tela de entrada nova**, com verificação dos recursos essenciais e conserto em um clique.
+- **Tema Gaming (PRO):** visual neon punk, sons próprios, menu lateral e painel rápido na entrada.
+- **Otimização inteligente por PC:** analisa cada componente e aplica só o que vale a pena. Também pela Beca.
+- **Relatório de sessão:** FPS, travadas, temperaturas e ping ao fechar o jogo.
+- **"Por que travou?":** aponta o culpado provável de um engasgo.
+- **Alerta de saúde:** SSD, temperatura, disco cheio e bateria.
+- **Nota do PC**, **perfis por jogo em um código** e **modo lan house**.
+- **Voltar à versão anterior** (vale a partir da próxima atualização) e **envio de erro com protocolo**.
+- **Saúde dos drivers e do boot**, com reversão de ajustes de driver após tela azul.
+- **Ache qualquer recurso:** busca por problema, página "Todos os recursos", favoritos e sugestões.
+- **Minha Conta:** plano, dispositivos, giftcard, afiliados (até 30% de comissão) e suporte.
+- **Planos:** Solo R$ 15,99, Duo R$ 27,99 e Squad (5) R$ 57,99 por mês. Quem já assina mantém o valor antigo.
+- **Instalador clássico**, com reparar, modificar e desinstalar.
+
+### Correções
+- Textos da navbar que sumiam.
+- Customizar não aparecia em janela pequena.
+- Ícones gigantes em algumas telas.
+- Ajustes que pioravam o desempenho foram corrigidos ou removidos.
+
+### Importante ao atualizar
+A 0.91.0 reorganiza as otimizações: desfaz as antigas, lista os ajustes feitos fora do PerfMax (você desmarca ou adia) e aplica as recomendadas para o seu PC. Há ponto de restauração e "desfazer tudo". O aviso aparece uma única vez.
+
+O instalador ainda não tem assinatura digital, então o Windows pode mostrar um aviso.
+
 ## 0.64.2 Beta 2
 
 ### Correções
