@@ -1,5 +1,11 @@
 # Novidades
 
+## 0.91.1
+
+### Correções
+- A atualização abre o instalador por um segundo caminho quando o Windows recusa o primeiro, e mostra o número do erro.
+- Cartões de novidades com desenhos do próprio recurso.
+
 ## 0.91.0
 
 Central de desempenho e personalização para PC gamer.
