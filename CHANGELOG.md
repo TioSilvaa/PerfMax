@@ -1,5 +1,11 @@
 # Novidades
 
+## 0.91.2
+
+### Correções
+- A atualização não reutiliza mais um instalador guardado que seja diferente do publicado.
+- Instalador e app com manifesto do Windows válido.
+
 ## 0.91.1
 
 ### Correções
