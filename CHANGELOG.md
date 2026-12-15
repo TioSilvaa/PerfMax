@@ -1,5 +1,15 @@
 # Novidades
 
+## 0.91.3
+
+### Novidades
+- Opções de barra de tarefas (pesquisa, Widgets, relógio com segundos) com busca e Beca.
+
+### Correções
+- A atualização não desfaz mais ajustes de aparência e privacidade.
+- Barra de seções vazia.
+- Erro claro ao baixar papéis de parede.
+
 ## 0.91.2
 
 ### Correções
